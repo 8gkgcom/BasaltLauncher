@@ -4,6 +4,10 @@
 
 **[下载 BasaltLauncher.exe](https://github.com/8gkgcom/BasaltLauncher/releases/latest/download/BasaltLauncher.exe)** · [版本与校验值](https://github.com/8gkgcom/BasaltLauncher/releases) · [构建说明](BUILD.md)
 
+![BasaltLauncher 启动参数页，展示模型选择、双卡协作、显存预留、KV 缓存和 API 设置](startup.png)
+
+*图中使用示例模型路径和模拟的显卡、内存数据。*
+
 ## 第一次使用
 
 1. 将 EXE 保存到独立目录。准备兼容的 `.basalt` 模型文件，模型权重需另备。
