@@ -1,0 +1,126 @@
+{
+  "url": "https://github.com/8gkgcom/BasaltLauncher/releases/download/v0.12.0-launcher.1/BasaltLauncher.exe",
+  "sha256": "c26d7ffe805b62200e4dade24136b3b346d396f04d69de93a6ded106d5acfec0",
+  "files": [
+    {
+      "name": "ada-73cfc9d554180b45f6df4e66.tar.xz",
+      "offset": 10615856,
+      "length": 50639000,
+      "deflate": false,
+      "size": 50639000,
+      "sha256": "683b95074c0dfe9e6a76f8e932448a2b013209466dd73f2f1b55e66e21ae52b6"
+    },
+    {
+      "name": "ampere-9c553f2012b02fdabe2ced9a.tar.xz",
+      "offset": 61254864,
+      "length": 38708524,
+      "deflate": false,
+      "size": 38708524,
+      "sha256": "35666d29576a84e3a36866b26fa653b71a694c7cc75fa9eb1d267280faebb517"
+    },
+    {
+      "name": "cuda-c24c4e3912d9bdab7b29dfc6.tar.xz",
+      "offset": 99963392,
+      "length": 382490532,
+      "deflate": false,
+      "size": 382490532,
+      "sha256": "37f4dd980b78fb75cda17aa6d4e6ddc3dfdae0f08fbfe7e2fef3f9199024b75b"
+    },
+    {
+      "name": "dotnet.LICENSE.txt",
+      "offset": 10304584,
+      "length": 9519,
+      "deflate": false,
+      "size": 9519,
+      "sha256": "7f6839a61ce892b79c6549e2dc5a81fdbd240a0b260f8881216b45b7fda8b45d"
+    },
+    {
+      "name": "dotnet.ThirdPartyNotices.txt",
+      "offset": 10314112,
+      "length": 94576,
+      "deflate": false,
+      "size": 94576,
+      "sha256": "387f2a4d457d0885d65589c117dab1bb9f36f2b8e0dfdcf807855078b05f5450"
+    },
+    {
+      "name": "engine-24a50d7b2ed1ef88fa6564c9.tar.xz",
+      "offset": 482453928,
+      "length": 64415120,
+      "deflate": false,
+      "size": 64415120,
+      "sha256": "086c47fc4578db7274f53aa61f356691b719d5b2c8561666a69287a9a42d1a5f"
+    },
+    {
+      "name": "liblzma-5.dll",
+      "offset": 10027008,
+      "length": 96945,
+      "deflate": true,
+      "size": 191836,
+      "sha256": "dc9edb9bd83b0371fe68d96cb3e70cd17b7a5aba958326a18f8210cb812432e9"
+    },
+    {
+      "name": "liblzma.LICENSE.txt",
+      "offset": 10298568,
+      "length": 607,
+      "deflate": false,
+      "size": 607,
+      "sha256": "0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1"
+    },
+    {
+      "name": "Microsoft.Web.WebView2.Core.dll",
+      "offset": 606787152,
+      "length": 130799,
+      "deflate": true,
+      "size": 603712,
+      "sha256": "88a3b62f45225a811cdb85df6dfd95c2bff9a0e43e3b04f813b125eaca56cc9f"
+    },
+    {
+      "name": "Microsoft.Web.WebView2.WinForms.dll",
+      "offset": 606917951,
+      "length": 19720,
+      "deflate": true,
+      "size": 38992,
+      "sha256": "b3a0e4513a9920bead16b5488586211f858ca9091298446e45e4dc8998891208"
+    },
+    {
+      "name": "preview-bde55c47ed8f19f765d96708.tar.br",
+      "offset": 566985944,
+      "length": 487149,
+      "deflate": false,
+      "size": 487149,
+      "sha256": "f0e2342f4d8d5ef2758e1bda615e196ab9ef8ff4972244aa6125071c453dbf32"
+    },
+    {
+      "name": "support-652de462587870a7abf1308d.tar.xz",
+      "offset": 546869056,
+      "length": 20116880,
+      "deflate": false,
+      "size": 20116880,
+      "sha256": "f5b64aeddb77fd9eb924692e995b6dcbc4a97bce1ac8dafcdcdca72d6cb9e031"
+    },
+    {
+      "name": "WebView2.LICENSE.txt",
+      "offset": 10299184,
+      "length": 1487,
+      "deflate": false,
+      "size": 1487,
+      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+    },
+    {
+      "name": "WebView2.NOTICE.txt",
+      "offset": 10300680,
+      "length": 3894,
+      "deflate": false,
+      "size": 3894,
+      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90"
+    },
+    {
+      "name": "WebView2Loader.dll",
+      "offset": 10408696,
+      "length": 165968,
+      "deflate": false,
+      "size": 165968,
+      "sha256": "462b36fd1be6ca9f7563466a89e57c41ef4a4def3e0a84fa885d203aea4a3aaf"
+    }
+  ]
+}

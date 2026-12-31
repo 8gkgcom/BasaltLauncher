@@ -1,0 +1,35 @@
+# Development and build output
+.runtime/
+.vs/
+bin/
+obj/
+dist/
+artifacts/
+__pycache__/
+*.pyc
+*.pdb
+*.user
+*.suo
+*.exe
+*.dll
+*.tar.xz
+*.tar.br
+
+# Local settings, logs and model files
+launcher-settings*
+*.log
+*.jsonl
+*.db
+*.sqlite*
+.env
+.env.*
+*.basalt
+*.gguf
+*.safetensors
+*.pem
+*.pfx
+logs/
+diagnostics/
+runtime/
+models/
+publish/

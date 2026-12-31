@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <PublishTrimmed>false</PublishTrimmed>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <PublishDocumentationFiles>false</PublishDocumentationFiles>
+    <SatelliteResourceLanguages>zh-Hans;en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <ApplicationIcon>Basalt.ico</ApplicationIcon>
+    <StartupObject>BasaltStartup</StartupObject>
+    <RuntimeDir Condition="'$(RuntimeDir)' == ''">$(MSBuildProjectDirectory)\.runtime</RuntimeDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="BasaltModels.cs;CompactSettings.cs;GpuSettings.cs;XzReadStream.cs;BundleCleanup.cs" />
+    <Content Include="$(RuntimeDir)\liblzma-5.dll" Link="liblzma-5.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <EmbeddedResource Include="$(RuntimeDir)\liblzma.LICENSE.txt" LogicalName="liblzma.LICENSE.txt" />
+    <Compile Include="BasaltStartup.cs;BasaltLauncher.cs;LauncherLayout.cs;BasaltControls.cs;AdaControls.cs;ModelHost.cs;AdaModelSettings.cs;PortableBundle.cs;PortableJson.cs;BasaltProfiles.cs;StrataMonitor.cs;AdaMonitor.cs;MonitorWeb.cs;BasaltDesktop.cs" />
+    <Reference Include="Microsoft.Web.WebView2.Core">
+      <HintPath>$(RuntimeDir)\Microsoft.Web.WebView2.Core.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms">
+      <HintPath>$(RuntimeDir)\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <EmbeddedResource Include="$(RuntimeDir)\WebView2Loader.dll" LogicalName="WebView2Loader.dll" />
+    <EmbeddedResource Include="$(RuntimeDir)\WebView2.LICENSE.txt" LogicalName="WebView2.LICENSE.txt" />
+    <EmbeddedResource Include="$(RuntimeDir)\WebView2.NOTICE.txt" LogicalName="WebView2.NOTICE.txt" />
+    <EmbeddedResource Include="$(RuntimeDir)\dotnet.LICENSE.txt" LogicalName="dotnet.LICENSE.txt" />
+    <EmbeddedResource Include="$(RuntimeDir)\dotnet.ThirdPartyNotices.txt" LogicalName="dotnet.ThirdPartyNotices.txt" />
+    <EmbeddedResource Include="Basalt.ico" LogicalName="launcher.ico" />
+    <EmbeddedResource Include="basalt-monitor.js" LogicalName="basalt-monitor.js" />
+    <EmbeddedResource Include="header.png" LogicalName="header.png" />
+    <EmbeddedResource Include="server_host.py" LogicalName="server_host.py" />
+    <BasaltPayload Include="$(RuntimeDir)\*.tar.xz;$(RuntimeDir)\*.tar.br" />
+    <EmbeddedResource Include="@(BasaltPayload)" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+  <Target Name="CheckPayloads" BeforeTargets="PrepareForBuild">
+    <Error Condition="'@(BasaltPayload->Count())' != '6'" Text="Run prepare.py with the matching BasaltLauncher release before building. See BUILD.md." />
+  </Target>
+</Project>
